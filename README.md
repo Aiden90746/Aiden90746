@@ -61,15 +61,50 @@ Realistic space flight with film scenes, an upgrade shop and an infinity mode.
 
 ---
 
+## Ultimate FX
+
+**My finance app. Learn the market, then practise with no money.**
+
+Live market news, an economic calendar, a trading simulator and 57 lessons, each with a video and a quiz.
+
+<img src="media/app.jpg" alt="Ultimate FX home page with market mood and next big event">
+
+<table>
+<tr>
+<td width="62%"><img src="media/simulator.jpg" alt="Trading simulator with a gold chart and Up and Down buttons"></td>
+<td width="38%"><a href="media/lesson.mp4"><img src="media/lesson.gif" alt="Lesson video: how to read a candle"></a></td>
+</tr>
+<tr>
+<td><b>Trading simulator</b><br>Real past charts. Up or down? No real money.</td>
+<td><b>Learn</b><br><a href="media/lesson.mp4">Watch this lesson with sound</a></td>
+</tr>
+</table>
+
+<sub>Education only, not financial advice. The code is private.</sub>
+
+---
+
+## YouTube
+
+**I am a YouTuber. I make animated YouTube Shorts.**
+
+On **A day in a life of ME**, an animated version of me lives a full day in a different job, from the first alarm to the last shift.
+
+[![Watch on YouTube](https://img.shields.io/badge/WATCH-A_day_in_a_life_of_ME-FF0000?style=for-the-badge&logo=youtube)](https://www.youtube.com/@ADayInALifeOfME-90)
+
+---
+
 ## Resume
 
-**Game creator: 3D browser games**
+**Game creator, app maker and YouTuber**
 
 | | |
 |---|---|
 | **What I do** | Game ideas, story, world design, boss design, play testing |
 | **Released** | 3 public 3D games in 3 styles: anime, survival and space |
-| **Works on** | The browser. The Wind Bell and Comet Run also have phone controls |
+| **Finance app** | Ultimate FX: news, calendar, trading simulator and 57 lessons |
+| **YouTube** | Animated Shorts on A day in a life of ME |
+| **Games run on** | The browser. The Wind Bell and Comet Run also have phone controls |
 | **How I build** | I direct the design and build with Claude Code, an AI coding tool |
 
 ![JavaScript](https://img.shields.io/badge/JavaScript-111?style=flat-square&logo=javascript)
