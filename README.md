@@ -2,6 +2,39 @@
 
 # AIDEN
 
+### Game creator, app maker and YouTuber
+
+</div>
+
+---
+
+## Ultimate FX
+
+**My finance app. Learn the market, then practise with no money.**
+
+Live market news, an economic calendar, a trading simulator and 57 lessons, each with a video and a quiz.
+
+<img src="media/app.jpg" alt="Ultimate FX home page with market mood and next big event">
+
+<table>
+<tr>
+<td width="62%"><img src="media/simulator.jpg" alt="Trading simulator with a gold chart and Up and Down buttons"></td>
+<td width="38%"><a href="media/lesson.mp4"><img src="media/lesson.gif" alt="Lesson video: how to read a candle"></a></td>
+</tr>
+<tr>
+<td><b>Trading simulator</b><br>Real past charts. Up or down? No real money.</td>
+<td><b>Learn</b><br><a href="media/lesson.mp4">Watch this lesson with sound</a></td>
+</tr>
+</table>
+
+<sub>Education only, not financial advice. The code is private.</sub>
+
+---
+
+## Games
+
+<div align="center">
+
 ### I build worlds you can play in one click.
 
 Anime islands. Zombie cities. Deep space.<br>
@@ -12,10 +45,6 @@ Real 3D, in your browser. No download. No install.
 [![Play Comet Run](https://img.shields.io/badge/PLAY-Comet_Run-F59E0B?style=for-the-badge)](https://aiden90746.github.io/comet-run/)
 
 </div>
-
----
-
-## Pick a world
 
 <table>
 <tr>
@@ -58,29 +87,6 @@ Realistic space flight with film scenes, an upgrade shop and an infinity mode.
 </td>
 </tr>
 </table>
-
----
-
-## Ultimate FX
-
-**My finance app. Learn the market, then practise with no money.**
-
-Live market news, an economic calendar, a trading simulator and 57 lessons, each with a video and a quiz.
-
-<img src="media/app.jpg" alt="Ultimate FX home page with market mood and next big event">
-
-<table>
-<tr>
-<td width="62%"><img src="media/simulator.jpg" alt="Trading simulator with a gold chart and Up and Down buttons"></td>
-<td width="38%"><a href="media/lesson.mp4"><img src="media/lesson.gif" alt="Lesson video: how to read a candle"></a></td>
-</tr>
-<tr>
-<td><b>Trading simulator</b><br>Real past charts. Up or down? No real money.</td>
-<td><b>Learn</b><br><a href="media/lesson.mp4">Watch this lesson with sound</a></td>
-</tr>
-</table>
-
-<sub>Education only, not financial advice. The code is private.</sub>
 
 ---
 
