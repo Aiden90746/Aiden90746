@@ -102,9 +102,9 @@ On **A day in a life of ME**, an animated version of me lives a full day in a di
 
 ## Resume
 
-**My name is built from trading candles. Open it and scroll.**
+**Fly through my work in 3D. Open it and scroll.**
 
-<a href="https://aiden90746.github.io/resume/"><img src="media/resume.jpg" alt="The name AIDEN built from 3D trading candles in a dark purple city"></a>
+<a href="https://aiden90746.github.io/resume/"><img src="media/resume.jpg" alt="The name AIDEN in shiny 3D letters with planets behind it"></a>
 
 <div align="center">
 
